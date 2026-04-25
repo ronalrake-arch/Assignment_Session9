@@ -95,5 +95,4 @@ Why LangChain:
 
 Part 4 -- Sketch of Agent Flow
 
-![](media/image1.png){width="6.268055555555556in"
-height="6.807638888888889in"}
+![](media/image1.png)
